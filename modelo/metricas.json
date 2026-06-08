@@ -1,0 +1,55 @@
+{
+  "acuracia_modelo": 0.7424,
+  "f1_macro": 0.7519,
+  "acuracia_baseline_regra": 0.5128,
+  "ganho_ml_pp": 22.96,
+  "cv_acuracia_media": 0.7378,
+  "cv_acuracia_std": 0.0111,
+  "n_treino": 3750,
+  "n_teste": 1250,
+  "classes": [
+    "BAIXO",
+    "MEDIO",
+    "ALTO",
+    "CRITICO"
+  ],
+  "relatorio": {
+    "ALTO": {
+      "precision": 0.6825842696629213,
+      "recall": 0.7210682492581603,
+      "f1-score": 0.7012987012987013,
+      "support": 337.0
+    },
+    "BAIXO": {
+      "precision": 0.8113207547169812,
+      "recall": 0.8242811501597445,
+      "f1-score": 0.8177496038034865,
+      "support": 313.0
+    },
+    "CRITICO": {
+      "precision": 0.8495145631067961,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.8120649651972158,
+      "support": 225.0
+    },
+    "MEDIO": {
+      "precision": 0.6810810810810811,
+      "recall": 0.672,
+      "f1-score": 0.676510067114094,
+      "support": 375.0
+    },
+    "accuracy": 0.7424,
+    "macro avg": {
+      "precision": 0.7561251671419449,
+      "recall": 0.7487817942989207,
+      "f1-score": 0.7519058343533744,
+      "support": 1250.0
+    },
+    "weighted avg": {
+      "precision": 0.7444163817658033,
+      "recall": 0.7424,
+      "f1-score": 0.74295934453225,
+      "support": 1250.0
+    }
+  }
+}
